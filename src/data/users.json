@@ -1,0 +1,12 @@
+[
+    {
+      "id": 1,
+      "name": "Иван Иванов",
+      "email": "ivan@example.com",
+      "password": "password123",
+      "competitions": [
+        { "id": 1, "name": "Футбол", "date": "2025-02-10" }
+      ]
+    }
+  ]
+  

@@ -1,0 +1,6 @@
+{
+    "username": "admin",
+    "password": "admin123",
+    "permissions": ["manage_news", "manage_competitions", "add_results"]
+  }
+  

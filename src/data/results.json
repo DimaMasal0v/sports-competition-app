@@ -1,0 +1,22 @@
+[
+  { "id": 1, "competition": "Футбол", "winner": "Команда А", "score": "3-1", "details": "Финал Кубка города" },
+  { "id": 2, "competition": "Баскетбол", "winner": "Команда Б", "score": "85-79", "details": "Чемпионат региона" },
+  { "id": 3, "competition": "Волейбол", "winner": "Команда В", "score": "2-1", "details": "Первенство страны" },
+  { "id": 4, "competition": "Теннис", "winner": "Игрок 1", "score": "6-4, 7-6", "details": "Открытый чемпионат" },
+  { "id": 5, "competition": "Шахматы", "winner": "Игрок 2", "score": "1-0", "details": "Чемпионат мира" },
+  { "id": 6, "competition": "Гандбол", "winner": "Команда Г", "score": "25-22", "details": "Сезон 2025" },
+  { "id": 7, "competition": "Регби", "winner": "Команда D", "score": "18-15", "details": "Международный кубок" },
+  { "id": 8, "competition": "Бокс", "winner": "Боксер 1", "score": "Нокаут", "details": "Чемпионский бой" },
+  { "id": 9, "competition": "Формула 1", "winner": "Команда F1", "score": "По времени", "details": "Гран-при Монцы" },
+  { "id": 10, "competition": "Лыжи", "winner": "Лыжник 1", "score": "15:35", "details": "Чемпионат мира" },
+  { "id": 11, "competition": "Плавание", "winner": "Пловец 2", "score": "54.6 сек.", "details": "Мировой рекорд" },
+  { "id": 12, "competition": "Сноуборд", "winner": "Сноубордист 3", "score": "93.5 балла", "details": "Кубок мира" },
+  { "id": 13, "competition": "Фехтование", "winner": "Фехтовальщик 1", "score": "2-0", "details": "Чемпионат Европы" },
+  { "id": 14, "competition": "Триатлон", "winner": "Триатлонист 2", "score": "3:45:30", "details": "Марафон в Барселоне" },
+  { "id": 15, "competition": "Пауэрлифтинг", "winner": "Лифтер 4", "score": "250 кг", "details": "Мировой рекорд" },
+  { "id": 16, "competition": "Каратэ", "winner": "Каратист 5", "score": "3-2", "details": "Чемпионат мира" },
+  { "id": 17, "competition": "Пинг-понг", "winner": "Игрок 6", "score": "11-9", "details": "Турнир в Пекине" },
+  { "id": 18, "competition": "Дартс", "winner": "Игрок 7", "score": "180", "details": "Международный чемпионат" },
+  { "id": 19, "competition": "Боулдинг", "winner": "Команда B", "score": "250 баллов", "details": "Чемпионат Европы" },
+  { "id": 20, "competition": "Скелетон", "winner": "Спортсмен 8", "score": "2:35.0", "details": "Чемпионат мира" }
+]
